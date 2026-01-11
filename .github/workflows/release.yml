@@ -71,6 +71,8 @@ jobs:
           -DCMAKE_OSX_DEPLOYMENT_TARGET=10.14 \
           -DENABLE_TESTS=OFF \
           -DENABLE_SCRIPTING=ON \
+          -DENABLE_WEBSOCKET=OFF \
+          -DENABLE_OPENSSL=OFF \
           -DENABLE_CCACHE=$enable_ccache \
           -DLAF_BACKEND=skia \
           -DSKIA_DIR=$(realpath skia) \
